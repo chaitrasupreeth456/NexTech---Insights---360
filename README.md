@@ -26,7 +26,11 @@ The solution includes five dashboard views:
 - **Supply Chain View** – Forecast Accuracy, Net Error, ABS Error, and inventory risk
 - **Executive View** – revenue, market share, top customers, top products, and channel mix
 
-> Screenshots are available in the `images/` folder.
+<p align="center">
+  <img src="images/Home_Page.png" alt="NexTech Insights Home Page" width="900"/>
+</p>
+
+> Additonal dashboard screenshots are available in the `images/` folder.
 
 ---
 
